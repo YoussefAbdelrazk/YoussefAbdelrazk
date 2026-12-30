@@ -1,92 +1,113 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:5636D3,100:00D9FF&height=230&section=header&text=Youssef%20Abdelrazk&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Frontend%20Engineering%20%7C%20DevOps%20%26%20Cloud&descAlignY=58&descSize=18" alt="Youssef Abdelrazk" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Frontend+Engineer+%40+Tawuniya;React+%7C+Next.js+%7C+TypeScript;Exploring+DevOps+%26+Cloud+Engineering;From+Source+Code+to+Production;Build.+Automate.+Scale.+Repeat." alt="Engineering introduction" />
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0E7490&height=190&section=header&text=Youssef%20Abdelrazk&fontSize=43&fontColor=FFFFFF&fontAlignY=43&desc=Frontend%20Engineer%20%7C%20DevOps%20%26%20Cloud%20Enthusiast&descSize=16&descAlignY=68" alt="Youssef Abdelrazk" />
 
-<p align="center">
-  <a href="https://youssef-portfoliio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=00D9FF" alt="Portfolio" /></a>
-  <a href="mailto:youssefabdelrazk2002@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://github.com/YoussefAbdelrazk"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <img src="https://komarev.com/ghpvc/?username=YoussefAbdelrazk&style=for-the-badge&color=5636D3&label=PROFILE+VIEWS" alt="Profile views" />
-</p>
+<a href="https://github.com/YoussefAbdelrazk"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1300&color=38BDF8&center=true&vCenter=true&width=700&lines=Engineering+experiences%2C+not+just+interfaces.;From+source+code+to+production.;Build+better.+Automate+smarter.+Scale+reliably." alt="Engineering philosophy" /></a>
 
-01 — Behind the Code
+<a href="https://youssef-portfoliio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+<a href="mailto:youssefabdelrazk2002@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+<a href="https://github.com/YoussefAbdelrazk"><img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
 
-$ whoami
-  Youssef Abdelrazk
+<sub>EGYPT   /   SOFTWARE ENGINEERING   /   CONTINUOUS LEARNING</sub>
 
-$ cat engineering-profile.yaml
+</div>
+
+***
+01 / The Engineer
+
+I'm a Frontend Engineer at Tawuniya and a Computer Science graduate with a passion for building scalable digital products and understanding the infrastructure behind them.
+
+My work spans modern frontend architecture, performance, reusable component systems and bilingual experiences. Beyond the browser, I'm developing practical expertise in DevOps, cloud infrastructure and deployment automation.
+
+engineer:
+  name: Youssef Abdelrazk
   role: Frontend Engineer
   company: Tawuniya
   education: Computer Science, Assiut University
-  location: Egypt
-  specialization: React, Next.js, TypeScript
-  expanding_into: DevOps & Cloud Engineering
-  mission: Build reliable software, from interface to infrastructure.
+  focus:
+    - Scalable frontend architecture
+    - Performance and developer experience
+    - Containerization and deployment automation
+  currently_exploring:
+    - Kubernetes and cloud-native systems
+    - Infrastructure as Code
+    - CI/CD and observability
 
-I'm a software engineer focused on building scalable, accessible and maintainable web applications. My interests extend beyond the browser into Linux, containerization, deployment automation and cloud infrastructure.
+02 / Engineering Toolkit
 
-I enjoy understanding the entire software delivery lifecycle — not just how an application is built, but how it is shipped, operated and improved.
+<table>
+<tr><td width="50%" valign="top">
+<h3>Frontend Engineering</h3>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,materialui,sass,redux&perline=5" alt="Frontend technologies" />
+<p>Component architecture · Responsive interfaces · State management · Internationalization</p>
+</td><td width="50%" valign="top">
+<h3>Infrastructure & DevOps</h3>
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,aws,gitlab,github,git&perline=5" alt="Infrastructure technologies" />
+<p>Linux · Containers · Reverse proxies · Cloud servers · Deployment scripting</p>
+</td></tr>
+<tr><td valign="top">
+<h3>Quality & Tooling</h3>
+<img src="https://skillicons.dev/icons?i=vite,vitest,jest,npm,pnpm,vscode,figma&perline=5" alt="Engineering tools" />
+<p>Testing · Build tooling · Code quality · Design collaboration</p>
+</td><td valign="top">
+<h3>Currently Learning</h3>
+<img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,jenkins,prometheus,grafana&perline=5" alt="Learning roadmap" />
+<p>Orchestration · Infrastructure as Code · Continuous delivery · Monitoring</p>
+</td></tr>
+</table>
 
-02 — Engineering Toolkit
-
-Domain	Technologies
-Frontend Engineering	<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css" alt="Frontend" />
-UI & Design Systems	<img src="https://skillicons.dev/icons?i=tailwind,materialui,sass,bootstrap,figma" alt="UI" />
-State & Data	<img src="https://skillicons.dev/icons?i=redux,react,nodejs,postgres,mongodb" alt="State and data" />
-DevOps & Infrastructure	<img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,git,github,gitlab" alt="Infrastructure" />
-Cloud & Engineering Tools	<img src="https://skillicons.dev/icons?i=aws,vite,vitest,vscode" alt="Cloud and tools" />
-	03 — From Source Code to Production
-
-flowchart LR
-    A[Source Code] --> B[Version Control]
-    B --> C[Build & Test]
-    C --> D[Containerize]
-    D --> E[Deploy]
-    E --> F[Observe & Improve]
-    F -. Feedback .-> A
-    classDef engineering fill:#161b22,stroke:#00d9ff,color:#ffffff
-    class A,B,C,D,E,F engineering
-
-My engineering interests span the entire delivery lifecycle, combining frontend development with infrastructure and automation.
-
-04 — Engineering in Practice
+03 / Selected Engineering Work
 
 Project	Engineering focus
-Tawuniya — Digital Insurance	Enterprise frontend development, reusable components, multilingual experiences and maintainable architecture.
-Assiut University — e-SIS	VPS deployment, Docker Compose, Nginx reverse proxy, load balancing, PostgreSQL, TLS and automated database backups.
-Cosmic E-sport	Modern web development with Next.js, TypeScript and Tailwind CSS.
-	05 — Currently Leveling Up
+Tawuniya	Enterprise frontend engineering, reusable UI, multilingual digital insurance experiences.
+Assiut University e-SIS	Production deployment, Docker Compose, Nginx load balancing, PostgreSQL, HTTPS and automated database backups.
+Cosmic E-sport	Modern web development using Next.js, TypeScript and Tailwind CSS.
+Galaxy Gaming Club	Responsive digital experiences for the gaming community.
+	04 / Beyond the Browser
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,python,docker,kubernetes,jenkins,terraform,ansible,aws,prometheus,grafana&perline=11" alt="Learning roadmap" />
-</p>
+<div align="center">
 
-Linux administration and Bash automation
-CI/CD pipelines and container orchestration
-Infrastructure as Code and configuration management
-AWS, observability and cloud-native engineering
+<sub>MY ENGINEERING MINDSET — FROM DEVELOPMENT TO OPERATIONS</sub>
 
-06 — GitHub Analytics
+<br/><br/>
+<img src="https://img.shields.io/badge/01%20%20DEVELOP-172554?style=for-the-badge&logo=react&logoColor=38BDF8" alt="Develop" />
+<img src="https://img.shields.io/badge/02%20%20VERSION-172554?style=for-the-badge&logo=git&logoColor=38BDF8" alt="Version" />
+<img src="https://img.shields.io/badge/03%20%20BUILD-172554?style=for-the-badge&logo=vite&logoColor=38BDF8" alt="Build" />
+<img src="https://img.shields.io/badge/04%20%20CONTAINERIZE-172554?style=for-the-badge&logo=docker&logoColor=38BDF8" alt="Containerize" />
+<img src="https://img.shields.io/badge/05%20%20DEPLOY-172554?style=for-the-badge&logo=nginx&logoColor=38BDF8" alt="Deploy" />
+<img src="https://img.shields.io/badge/06%20%20OBSERVE-172554?style=for-the-badge&logo=grafana&logoColor=38BDF8" alt="Observe" />
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YoussefAbdelrazk&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=A78BFA&text_color=C9D1D9" alt="GitHub stats" />
-  <img width="48%" src="https://streak-stats.demolab.com?user=YoussefAbdelrazk&theme=github-dark-blue&hide_border=true&background=0D1117&ring=00D9FF&fire=A78BFA&currStreakLabel=00D9FF" alt="Contribution streak" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefAbdelrazk&bg_color=0D1117&color=C9D1D9&line=00D9FF&point=A78BFA&area=true&hide_border=true" alt="Contribution activity" />
-</p>
+</div>
 
+I believe great software is not only about what users see. It's also about how reliably it runs, how easily it can be maintained, and how confidently teams can deliver changes.
 
-07 — Engineering Philosophy
+05 / GitHub Telemetry
 
-> Great engineering is not just about writing code. It's about building systems that are reliable, maintainable and ready to evolve.
+<div align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YoussefAbdelrazk&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
+<img width="48%" src="https://streak-stats.demolab.com?user=YoussefAbdelrazk&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="Contribution streak" />
 
-<p align="center"><code>BUILD WITH PURPOSE · AUTOMATE WITH INTENT · KEEP LEARNING</code></p>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YoussefAbdelrazk&bg_color=0d1117&color=94a3b8&line=38bdf8&point=ffffff&area=true&area_color=172554&hide_border=true&custom_title=Contribution%20Timeline" alt="Contribution timeline" />
 
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:5636D3,100:00D9FF&height=120&section=footer" alt="Footer" />
-</p>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefAbdelrazk&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Repository language distribution" />
+</div>
+
+06 / What's Next
+
+Deepen Linux administration and Bash automation skills.
+Build repeatable CI/CD pipelines and containerized environments.
+Explore Kubernetes, Terraform and cloud-native architecture through hands-on projects.
+Bridge frontend engineering and reliable production operations.
+
+***
+<div align="center">
+
+Build with purpose. Engineer for reliability.
+
+<a href="mailto:youssefabdelrazk2002@gmail.com">Let's connect</a>   ·   <a href="https://youssef-portfoliio.vercel.app/">Explore my portfolio</a>
+
+<img src="https://komarev.com/ghpvc/?username=YoussefAbdelrazk&style=flat-square&color=0e7490&label=PROFILE+VIEWS" alt="Profile views" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0E7490&height=12&section=footer" alt="" />
+
+</div>
