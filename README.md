@@ -1,14 +1,30 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:172554,100:0E7490&height=190&section=header&text=Youssef%20Abdelrazk&fontSize=43&fontColor=FFFFFF&fontAlignY=43&desc=Frontend%20Engineer%20%7C%20DevOps%20%26%20Cloud%20Enthusiast&descSize=16&descAlignY=68" alt="Youssef Abdelrazk" />
+  <h1>YOUSSEF ABDELRAZK</h1>
 
-<a href="https://github.com/YoussefAbdelrazk"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1300&color=38BDF8&center=true&vCenter=true&width=700&lines=Engineering+experiences%2C+not+just+interfaces.;From+source+code+to+production.;Build+better.+Automate+smarter.+Scale+reliably." alt="Engineering philosophy" /></a>
+  <h3>
+    Frontend Engineer | DevOps & Cloud Engineering
+  </h3>
 
-<a href="https://youssef-portfoliio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
-<a href="mailto:youssefabdelrazk2002@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
-<a href="https://github.com/YoussefAbdelrazk"><img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=From+source+code+to+production.;Building+scalable+web+applications.;Automating+infrastructure.;Build.+Automate.+Deploy.+Scale." alt="Typing SVG" />
 
-<sub>EGYPT   /   SOFTWARE ENGINEERING   /   CONTINUOUS LEARNING</sub>
+  <br/><br/>
+
+  <a href="https://youssef-portfoliio.vercel.app/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" />
+  </a>
+  <a href="mailto:youssefabdelrazk2002@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" />
+  </a>
+  <a href="https://github.com/YoussefAbdelrazk">
+    <img src="https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" />
+  </a>
+
+  <br/><br/>
+
+  <sub>
+    BUILD • AUTOMATE • DEPLOY • SCALE
+  </sub>
 
 </div>
 
